@@ -1,0 +1,16 @@
+{
+  "date": "28 novembre",
+  "titre": "Le sketch du jour",
+  "sujet": "Le gendarme couché sous la neige",
+  "bandeau": "Le sketch du jour",
+  "format": "dialogue",
+  "decor": "neige",
+  "lignes": [
+    {"perso": "pepite", "texte": "Chut, Gaston ! Roule tout doux, il y a un gendarme couché devant !"},
+    {"perso": "gaston", "texte": "C'est un ralentisseur. On dit aussi dos d'âne."},
+    {"perso": "pepite", "texte": "Un âne en plus ?! Il y a toute une ferme qui dort sous la route ?"},
+    {"perso": "gaston", "texte": "Non. Juste une bosse pour ralentir."},
+    {"perso": "pepite", "texte": "Alors pourquoi ton gendarme a une carotte sur le nez et une écharpe ?"},
+    {"perso": "gaston", "texte": "Ça, c'est un bonhomme de neige. Et toi, tu dis gendarme couché ou dos d'âne ? Dis-le en commentaire !"}
+  ]
+}
