@@ -1,0 +1,17 @@
+{
+  "date": "28 novembre",
+  "titre": "Le saviez-vous ?",
+  "sujet": "Un bébé a plus d'os qu'un adulte",
+  "bandeau": "Le saviez-vous ?",
+  "format": "quiz",
+  "decor": "pluie",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston, un bébé a combien d'os ? 150, 206 ou 300 ? A, B ou C ?"},
+    {"perso": "gaston", "texte": "Réponse dans 3, 2, 1 ! C : environ 300 os."},
+    {"perso": "pepite", "texte": "Quoi ?! Plus que nous, les adultes ? Impossible !"},
+    {"perso": "gaston", "texte": "Si. Beaucoup sont encore en cartilage. En grandissant, ils se soudent entre eux."},
+    {"perso": "gaston", "texte": "Résultat : un adulte n'en garde que 206. Le crâne, par exemple, est fait de plaques qui fusionnent."},
+    {"perso": "pepite", "texte": "Donc les bébés sont livrés en kit, et on finit le montage en vingt ans !"},
+    {"perso": "pepite", "texte": "Tu avais trouvé ? Dis-le en commentaire !"}
+  ]
+}
