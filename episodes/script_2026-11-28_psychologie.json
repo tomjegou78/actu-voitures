@@ -1,0 +1,57 @@
+{
+ "date": "28 novembre",
+ "titre": "L'illusion de contrôle",
+ "sujet": "Pourquoi on a plus peur en passager",
+ "bandeau": "Psycho en 30 s",
+ "numero": 21,
+ "style": "carnet",
+ "format": "narration",
+ "decor": "nuit",
+ "lignes": [
+  {
+   "perso": "pepite",
+   "texte": "Pourquoi j'ai la frousse en passager, alors qu'au volant je suis zen ?",
+   "visuel": "pepite",
+   "effet": "Aïe !",
+   "mot_cle": "frousse"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Quand tu tiens le volant, ton cerveau se sent aux commandes.",
+   "visuel": "cerveau",
+   "mot_cle": "commandes"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Alors il juge la même route moins dangereuse.",
+   "visuel": "route",
+   "effet": "Zioum !",
+   "mot_cle": "dangereuse"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Les chercheurs appellent ça l'illusion de contrôle.",
+   "visuel": "alerte",
+   "mot_cle": "illusion"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Dans une étude, ceux qui s'imaginaient au volant choisissaient de rouler plus vite que ceux qui s'imaginaient passagers.",
+   "visuel": "chrono",
+   "mot_cle": "vite"
+  },
+  {
+   "perso": "gaston",
+   "texte": "L'astuce : demande-toi si ta vitesse te rassurerait sur le siège passager.",
+   "visuel": "ampoule",
+   "effet": "Clic !",
+   "mot_cle": "passager"
+  },
+  {
+   "perso": "pepite",
+   "texte": "Bonne idée ! Et toi, tu as plus peur à quelle place ?",
+   "visuel": "duo",
+   "mot_cle": "place"
+  }
+ ]
+}
