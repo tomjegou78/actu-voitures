@@ -1,0 +1,18 @@
+{
+  "date": "29 novembre",
+  "titre": "Le sketch du jour",
+  "sujet": "Le drive fermé à minuit",
+  "bandeau": "Le sketch du jour",
+  "format": "dialogue",
+  "decor": "nuit",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston, alerte faim ! Je fais mon tout premier drive !"},
+    {"perso": "gaston", "texte": "Parle fort. Et articule."},
+    {"perso": "pepite", "texte": "Bonsoir ! Un menu géant, des frites, et une sauce au liquide de refroidissement !"},
+    {"perso": "gaston", "texte": "Ça, ils n'ont pas."},
+    {"perso": "pepite", "texte": "Dix minutes que je commande et personne ne répond. Ils boudent ?"},
+    {"perso": "gaston", "texte": "Non. Le drive ferme à minuit. Tu parles à la borne de recharge."},
+    {"perso": "pepite", "texte": "Ah ! Voilà pourquoi elle m'a répondu : « Plein terminé, bon appétit » !"},
+    {"perso": "gaston", "texte": "Et vous, votre pire galère au drive ? En commentaire."}
+  ]
+}
