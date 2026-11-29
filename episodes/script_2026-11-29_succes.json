@@ -1,0 +1,42 @@
+{
+  "date": "29 novembre",
+  "titre": "Pépite et Gaston",
+  "sujet": "Le pouvoir du « pas encore »",
+  "bandeau": "Mindset",
+  "format": "dialogue",
+  "decor": "coucher",
+  "lignes": [
+    {
+      "perso": "pepite",
+      "texte": "Gaston, c'est décidé : je suis nulle en créneau. Point final !"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Ajoute deux mots à ta phrase : pas encore."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Je ne suis pas encore bonne en créneau ? Ça change quoi ?"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Tout. « Nulle », c'est une porte fermée. « Pas encore », c'est un chemin."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Comme le jour où j'ai appris à démarrer en côte sans caler ?"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Exactement. Ce soir, tu notes ce qui bloque, tu t'entraînes dix minutes, et demain, tu recommences."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Pas nulle, juste pas encore prête. Franchement, Gaston, ça me plaît beaucoup plus comme ça !"
+    },
+    {
+      "perso": "pepite",
+      "texte": "Et toi, c'est quoi ton « pas encore » ? Dis-le en commentaire !"
+    }
+  ]
+}
