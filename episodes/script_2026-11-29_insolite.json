@@ -1,0 +1,15 @@
+{
+  "date": "29 novembre",
+  "titre": "Le saviez-vous ?",
+  "sujet": "L'escargot a des milliers de dents",
+  "bandeau": "Le saviez-vous ?",
+  "format": "flash",
+  "decor": "pluie",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston ! Un escargot a des milliers de dents ? N'importe quoi !"},
+    {"perso": "gaston", "texte": "C'est vrai. Elles sont minuscules, rangées en rangées sur une langue qui râpe, la radula."},
+    {"perso": "pepite", "texte": "Une langue en papier de verre ? Et quand elles s'usent ?"},
+    {"perso": "gaston", "texte": "De nouvelles dents poussent à l'arrière, comme sur un tapis roulant."},
+    {"perso": "pepite", "texte": "Moi, je change juste mes pneus. Tu savais, toi ? Dis-le en commentaire !"}
+  ]
+}
