@@ -1,0 +1,51 @@
+{
+ "date": "29 novembre",
+ "titre": "Le pilote automatique du cerveau",
+ "sujet": "Pourquoi on file au boulot le samedi",
+ "bandeau": "Psycho en 30 s",
+ "numero": 22,
+ "style": "carnet",
+ "format": "narration",
+ "decor": "nuit",
+ "lignes": [
+  {
+   "perso": "pepite",
+   "texte": "Je voulais aller au marché samedi, et je me suis retrouvée devant le bureau !",
+   "visuel": "route",
+   "effet": "Oups !",
+   "mot_cle": "bureau"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Normal. Ton cerveau a pris le volant en mode habitude.",
+   "visuel": "cerveau",
+   "mot_cle": "habitude"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Selon les études de la psychologue Wendy Wood, environ quarante pour cent de nos gestes quotidiens sont des habitudes.",
+   "visuel": "chrono",
+   "mot_cle": "habitudes"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Le même trajet, le même rond-point, et ton cerveau lance le parcours tout seul.",
+   "visuel": "cerveau",
+   "effet": "Clic !",
+   "mot_cle": "parcours"
+  },
+  {
+   "perso": "gaston",
+   "texte": "L'astuce : change le signal de départ. Lance le GPS ou colle un mot sur le tableau de bord.",
+   "visuel": "ampoule",
+   "effet": "Bam !",
+   "mot_cle": "signal"
+  },
+  {
+   "perso": "pepite",
+   "texte": "Et toi, ta voiture t'a déjà emmené au boulot un jour de repos ?",
+   "visuel": "duo",
+   "mot_cle": "repos"
+  }
+ ]
+}
