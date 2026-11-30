@@ -1,0 +1,19 @@
+{
+ "date": "30 novembre",
+ "titre": "Le pied dans la porte",
+ "sujet": "Pourquoi un petit oui en entraîne un grand",
+ "bandeau": "Psycho en 30 s",
+ "numero": 23,
+ "style": "carnet",
+ "format": "narration",
+ "decor": "nuit",
+ "lignes": [
+  {"perso": "pepite", "texte": "Pourquoi je finis toujours par dire oui à tout ?", "visuel": "pepite", "mot_cle": "tout"},
+  {"perso": "gaston", "texte": "C'est le pied dans la porte. Un petit oui en prépare un grand.", "visuel": "gaston", "effet": "Clic !", "mot_cle": "porte"},
+  {"perso": "gaston", "texte": "En 1966, des chercheurs demandent d'installer un énorme panneau Conduisez prudemment dans son jardin.", "visuel": "route", "mot_cle": "panneau"},
+  {"perso": "gaston", "texte": "Ceux qui avaient d'abord accepté un minuscule écriteau disent oui bien plus souvent.", "visuel": "alerte", "effet": "Bam !", "mot_cle": "minuscule"},
+  {"perso": "gaston", "texte": "Ton cerveau veut rester cohérent. Il se dit : je suis quelqu'un qui aide.", "visuel": "cerveau", "mot_cle": "cohérent"},
+  {"perso": "gaston", "texte": "L'astuce : avant le deuxième oui, demande-toi si tu l'aurais dit tout de suite.", "visuel": "ampoule", "effet": "Zioum !", "mot_cle": "deuxième"},
+  {"perso": "pepite", "texte": "Bon, je repose les options du garage. Et toi, on t'a déjà eu comme ça ?", "visuel": "duo", "mot_cle": "options"}
+ ]
+}
