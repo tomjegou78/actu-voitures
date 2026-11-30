@@ -1,0 +1,16 @@
+{
+  "date": "30 novembre",
+  "titre": "Le sketch du jour",
+  "sujet": "Le sapin de Noël sur le toit",
+  "bandeau": "Le sketch du jour",
+  "format": "dialogue",
+  "decor": "neige",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston, au secours ! J'ai une forêt qui pousse sur mon toit !"},
+    {"perso": "gaston", "texte": "C'est le sapin de Noël. On l'a attaché ce matin."},
+    {"perso": "pepite", "texte": "Il me chatouille le pare-brise et il sème ses aiguilles dans mes essuie-glaces !"},
+    {"perso": "gaston", "texte": "Roule doucement. Plus que deux virages."},
+    {"perso": "pepite", "texte": "Gaston, le sapin me parle ! Il dit qu'il veut rentrer dans sa forêt !"},
+    {"perso": "gaston", "texte": "Non, ça, c'est l'écureuil caché dedans. Et chez vous, le sapin est arrivé avec un passager ? Dites-le en commentaire !"}
+  ]
+}
