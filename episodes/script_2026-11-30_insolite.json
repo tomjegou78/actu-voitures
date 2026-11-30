@@ -1,0 +1,18 @@
+{
+  "date": "30 novembre",
+  "titre": "Le saviez-vous ?",
+  "sujet": "Le dauphin dort avec un demi-cerveau",
+  "bandeau": "Le saviez-vous ?",
+  "format": "dialogue",
+  "decor": "nuit",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston ! Il paraît que les dauphins dorment avec un œil ouvert !"},
+    {"perso": "gaston", "texte": "C'est vrai. Et avec une seule moitié du cerveau."},
+    {"perso": "pepite", "texte": "Une moitié ?! Et l'autre moitié, elle fait quoi ? Elle regarde la télé ?"},
+    {"perso": "gaston", "texte": "Elle reste éveillée. Le dauphin doit remonter respirer à la surface, et surveiller les dangers."},
+    {"perso": "pepite", "texte": "Donc il ne dort jamais vraiment ?"},
+    {"perso": "gaston", "texte": "Si. Les deux moitiés dorment chacune leur tour. L'œil fermé est celui du côté opposé à la moitié qui dort."},
+    {"perso": "pepite", "texte": "Génial ! Ce soir, je dors avec un seul phare allumé !"},
+    {"perso": "gaston", "texte": "Et toi, tu dors plutôt comme un dauphin ou comme une marmotte ? Dis-le en commentaire !"}
+  ]
+}
