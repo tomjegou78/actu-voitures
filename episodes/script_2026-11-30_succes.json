@@ -1,0 +1,17 @@
+{
+  "date": "30 novembre",
+  "titre": "Le mindset de Pépite et Gaston",
+  "sujet": "Téléphone loin, cerveau libre",
+  "bandeau": "Mindset",
+  "format": "quiz",
+  "decor": "campagne",
+  "lignes": [
+    {"perso": "pepite", "texte": "Pour bien te concentrer, ton téléphone : A, retourné sur le bureau, B, en silencieux dans ta poche, ou C, dans une autre pièce ?"},
+    {"perso": "gaston", "texte": "Réponse dans 3, 2, 1 ! C, dans une autre pièce."},
+    {"perso": "pepite", "texte": "Mais il est retourné, en silencieux, il ne fait rien !"},
+    {"perso": "gaston", "texte": "Ton cerveau sait qu'il est là. Dans une étude, les étudiants réussissaient mieux avec le téléphone dans une autre pièce."},
+    {"perso": "pepite", "texte": "Alors il me faut plus de volonté ?"},
+    {"perso": "gaston", "texte": "Non. Éloigne la tentation. Dès aujourd'hui, quand tu travailles, téléphone hors de la pièce."},
+    {"perso": "pepite", "texte": "Moi, je le range dans le coffre ! Tu avais trouvé ? Dis-le en commentaire !"}
+  ]
+}
