@@ -1,0 +1,15 @@
+{
+  "date": "1er décembre",
+  "titre": "Pépite & Gaston",
+  "sujet": "Commencer par la tâche la plus dure",
+  "bandeau": "Mindset",
+  "format": "flash",
+  "decor": "neige",
+  "lignes": [
+    {"perso": "pepite", "texte": "1440 minutes dans une journée, et ma tâche la plus dure, je la repousse toujours à la fin !"},
+    {"perso": "gaston", "texte": "Inverse. Demain matin, tu commences par elle. Rien d'autre avant."},
+    {"perso": "pepite", "texte": "Même avant mes messages ?"},
+    {"perso": "gaston", "texte": "Surtout avant. Le plus dur fait, le reste de la journée roule tout seul."},
+    {"perso": "pepite", "texte": "Et toi, ta tâche la plus dure de demain, c'est quoi ? Dis-le en commentaire !"}
+  ]
+}
