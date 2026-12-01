@@ -1,0 +1,17 @@
+{
+  "date": "1er décembre",
+  "titre": "Pépite & Gaston",
+  "sujet": "La girafe a autant d'os dans le cou que nous",
+  "bandeau": "Le saviez-vous ?",
+  "format": "quiz",
+  "decor": "campagne",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston, quiz ! Combien d'os dans le cou d'une girafe ? A, 7. B, 25. C, 50 ?"},
+    {"perso": "gaston", "texte": "Réponse dans 3, 2, 1 ! A : sept. Exactement comme toi et moi."},
+    {"perso": "pepite", "texte": "Sept ?! Avec un cou de deux mètres ? Impossible !"},
+    {"perso": "gaston", "texte": "Si. Presque tous les mammifères en ont sept. Chez la girafe, chaque vertèbre peut mesurer environ 25 centimètres."},
+    {"perso": "pepite", "texte": "Donc moi, avec mon petit capot, j'ai juste des vertèbres de poche ?"},
+    {"perso": "gaston", "texte": "Toi, tu n'as pas de cou du tout. Juste un rétroviseur."},
+    {"perso": "pepite", "texte": "Tu avais trouvé ? Dis-le en commentaire !"}
+  ]
+}
