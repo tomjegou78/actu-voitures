@@ -1,0 +1,18 @@
+{
+  "date": "1er décembre",
+  "titre": "Le sketch du jour",
+  "sujet": "La porte de garage qui ne s'ouvre pas",
+  "bandeau": "Le sketch du jour",
+  "format": "dialogue",
+  "decor": "coucher",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston ! Ma porte de garage refuse de me laisser rentrer !"},
+    {"perso": "gaston", "texte": "Ton conducteur appuie sur la télécommande ?"},
+    {"perso": "pepite", "texte": "Depuis dix minutes ! Il appuie, il secoue, il souffle dessus, il la lève vers le ciel !"},
+    {"perso": "gaston", "texte": "Les piles, peut-être."},
+    {"perso": "pepite", "texte": "Il les a changées ! Maintenant, il est debout sur mon capot, le bras tendu comme une statue !"},
+    {"perso": "gaston", "texte": "Et la porte ?"},
+    {"perso": "pepite", "texte": "Toujours rien ! Par contre, derrière la fenêtre, la télé du salon s'allume, s'éteint et se rallume toute seule."},
+    {"perso": "gaston", "texte": "Il tient la télécommande de la télé. Et vous, avec quoi vous avez déjà essayé d'ouvrir le garage ? Dites-le en commentaire !"}
+  ]
+}
