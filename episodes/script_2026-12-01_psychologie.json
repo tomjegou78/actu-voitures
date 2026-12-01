@@ -1,0 +1,19 @@
+{
+ "date": "1er décembre",
+ "titre": "L'effet de halo",
+ "sujet": "Pourquoi une voiture qui brille paraît fiable",
+ "bandeau": "Psycho en 30 s",
+ "numero": 24,
+ "style": "carnet",
+ "format": "narration",
+ "decor": "nuit",
+ "lignes": [
+  {"perso": "pepite", "texte": "Pourquoi une voiture qui brille me paraît forcément fiable ?", "visuel": "pepite", "mot_cle": "brille", "effet": "Bling !"},
+  {"perso": "gaston", "texte": "C'est l'effet de halo, décrit par le psychologue Thorndike en 1920.", "visuel": "cerveau", "mot_cle": "halo"},
+  {"perso": "gaston", "texte": "Une seule qualité visible éclaire tout le reste.", "visuel": "cerveau", "mot_cle": "qualité", "effet": "Clic !"},
+  {"perso": "gaston", "texte": "Carrosserie propre ? Ton cerveau conclut : moteur en forme, vendeur honnête.", "visuel": "alerte", "mot_cle": "honnête"},
+  {"perso": "gaston", "texte": "Pourtant, un bon lavage ne dit rien des freins.", "visuel": "route", "mot_cle": "freins"},
+  {"perso": "gaston", "texte": "L'astuce : vérifie chaque point à part, avec une liste.", "visuel": "ampoule", "mot_cle": "liste", "effet": "Bam !"},
+  {"perso": "pepite", "texte": "Et toi, tu t'es déjà fait avoir par une voiture trop brillante ?", "visuel": "duo", "mot_cle": "brillante"}
+ ]
+}
