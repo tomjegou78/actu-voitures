@@ -1,0 +1,16 @@
+{
+  "date": "2 décembre",
+  "titre": "Le sketch du jour",
+  "sujet": "Le chariot fugueur du supermarché",
+  "bandeau": "Le sketch du jour",
+  "format": "dialogue",
+  "decor": "nuit",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston ! Un chariot fonce droit sur moi !"},
+    {"perso": "gaston", "texte": "Calme-toi. Il roule à deux à l'heure."},
+    {"perso": "pepite", "texte": "Il me fixe, Gaston ! Il veut ma place, c'est sûr !"},
+    {"perso": "gaston", "texte": "Non. Il s'est perdu. Pousse-le doucement vers l'abri."},
+    {"perso": "pepite", "texte": "Voilà, c'est fait ! Euh, pourquoi il me suit jusqu'à la sortie ?"},
+    {"perso": "gaston", "texte": "Bravo, tu viens d'adopter un chariot. Aidez-nous à lui trouver un nom en commentaire !"}
+  ]
+}
