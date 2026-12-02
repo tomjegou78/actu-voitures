@@ -1,0 +1,19 @@
+{
+ "date": "2 décembre",
+ "titre": "Pourquoi la voiture neuve ne fait plus rêver",
+ "sujet": "Pourquoi la joie de la voiture neuve s'use",
+ "bandeau": "Psycho en 30 s",
+ "numero": 25,
+ "style": "carnet",
+ "format": "narration",
+ "decor": "nuit",
+ "lignes": [
+  {"perso": "pepite", "texte": "Pourquoi ma voiture neuve ne me fait déjà plus rien ?", "visuel": "pepite", "effet": "Pfff !", "mot_cle": "neuve"},
+  {"perso": "gaston", "texte": "Le premier jour, ton cerveau fait la fête à chaque virage.", "visuel": "route", "effet": "Zioum !", "mot_cle": "fête"},
+  {"perso": "gaston", "texte": "Puis il s'habitue, et la joie redescend doucement.", "visuel": "cerveau", "mot_cle": "habitue"},
+  {"perso": "gaston", "texte": "Les chercheurs appellent ça l'adaptation hédonique.", "visuel": "cerveau", "mot_cle": "adaptation"},
+  {"perso": "gaston", "texte": "Une étude de Cornell le montre : la joie d'un objet s'use plus vite que celle d'une expérience.", "visuel": "chrono", "mot_cle": "expérience"},
+  {"perso": "gaston", "texte": "L'astuce : sers-toi de ta voiture pour vivre des moments, pas juste pour la posséder.", "visuel": "ampoule", "effet": "Clic !", "mot_cle": "moments"},
+  {"perso": "pepite", "texte": "Road trip ce week-end ! Et toi, ta dernière vraie balade, c'était quand ?", "visuel": "duo", "mot_cle": "balade"}
+ ]
+}
