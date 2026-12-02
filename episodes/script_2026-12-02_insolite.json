@@ -1,0 +1,30 @@
+{
+  "date": "2 décembre",
+  "titre": "Le saviez-vous ?",
+  "sujet": "Un sucre d'étoile pèse un milliard de tonnes",
+  "bandeau": "Le saviez-vous ?",
+  "format": "flash",
+  "decor": "coucher",
+  "lignes": [
+    {
+      "perso": "gaston",
+      "texte": "Un morceau d'étoile gros comme un sucre pèse un milliard de tonnes."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Un milliard ?! Impossible, Gaston, c'est un petit sucre !"
+    },
+    {
+      "perso": "gaston",
+      "texte": "C'est une étoile à neutrons. Plus lourde que le Soleil, tassée dans une boule de vingt kilomètres."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Donc un seul sucre pèse autant qu'une montagne ?"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Exactement. Alors pas de ça dans ton café. Tu le savais ? Dis-le en commentaire !"
+    }
+  ]
+}
