@@ -1,0 +1,18 @@
+{
+  "date": "2 décembre",
+  "titre": "Les leçons de réussite de Pépite et Gaston",
+  "sujet": "Agir sans attendre la motivation",
+  "bandeau": "Mindset",
+  "format": "dialogue",
+  "decor": "pluie",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston, il pleut, zéro motivation. Mon sport, je le ferai demain !"},
+    {"perso": "gaston", "texte": "Et s'il pleut encore demain ?"},
+    {"perso": "pepite", "texte": "Ben j'attendrai que l'envie revienne. Elle revient toujours, non ?"},
+    {"perso": "gaston", "texte": "Souvent, l'envie arrive après avoir commencé. Pas avant."},
+    {"perso": "pepite", "texte": "Comme mon chauffage ! Il faut d'abord démarrer le moteur pour qu'il chauffe."},
+    {"perso": "gaston", "texte": "Exactement. Promets-toi juste cinq minutes. Après, tu as le droit d'arrêter."},
+    {"perso": "pepite", "texte": "Cinq minutes, ça je peux ! J'enfile mes pneus pluie et j'y vais."},
+    {"perso": "pepite", "texte": "Et toi, c'est quoi la chose que tu repousses ? Dis-le en commentaire !"}
+  ]
+}
