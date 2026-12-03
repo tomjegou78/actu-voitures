@@ -1,0 +1,18 @@
+{
+  "date": "3 décembre",
+  "titre": "Pépite et Gaston",
+  "sujet": "Les loutres de mer dorment main dans la main",
+  "bandeau": "Le saviez-vous ?",
+  "format": "dialogue",
+  "decor": "campagne",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston ! Il paraît que des animaux dorment en se tenant la main !"},
+    {"perso": "gaston", "texte": "C'est vrai. Les loutres de mer."},
+    {"perso": "pepite", "texte": "Arrête, c'est trop mignon pour être vrai !"},
+    {"perso": "gaston", "texte": "Elles dorment sur le dos, à la surface de l'eau. Sans attache, le courant les emporte."},
+    {"perso": "pepite", "texte": "Alors elles s'accrochent entre elles ?"},
+    {"perso": "gaston", "texte": "Oui. Parfois patte dans la patte, souvent enroulées dans les algues. Un groupe de loutres, ça s'appelle un radeau."},
+    {"perso": "pepite", "texte": "Moi aussi je veux dormir accrochée à toi au parking !"},
+    {"perso": "gaston", "texte": "On a déjà un frein à main, Pépite. Et toi, tu dors comment ? Dis-le en commentaire !"}
+  ]
+}
