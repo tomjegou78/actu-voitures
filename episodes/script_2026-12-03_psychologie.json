@@ -1,0 +1,57 @@
+{
+ "date": "3 décembre",
+ "titre": "Le GPS et ta mémoire des lieux",
+ "sujet": "Pourquoi on ne retient plus la route avec GPS",
+ "bandeau": "Psycho en 30 s",
+ "numero": 26,
+ "style": "carnet",
+ "format": "narration",
+ "decor": "nuit",
+ "lignes": [
+  {
+   "perso": "pepite",
+   "texte": "Si toi aussi tu fais le même trajet dix fois et tu ne le connais toujours pas sans GPS.",
+   "visuel": "route",
+   "mot_cle": "GPS"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Normal. Quand tu suis la petite voix, ton cerveau obéit au lieu de construire une carte.",
+   "visuel": "cerveau",
+   "effet": "Clic !",
+   "mot_cle": "carte"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Et une carte mentale, ça se muscle seulement si tu t'en sers.",
+   "visuel": "cerveau",
+   "mot_cle": "muscle"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Une étude de l'université McGill a suivi des conducteurs pendant trois ans.",
+   "visuel": "chrono",
+   "mot_cle": "McGill"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Plus ils utilisaient le GPS, plus leur mémoire des lieux baissait.",
+   "visuel": "alerte",
+   "effet": "Bam !",
+   "mot_cle": "mémoire"
+  },
+  {
+   "perso": "gaston",
+   "texte": "L'astuce : sur tes trajets connus, coupe le GPS et choisis des points de repère.",
+   "visuel": "ampoule",
+   "effet": "Zioum !",
+   "mot_cle": "repère"
+  },
+  {
+   "perso": "pepite",
+   "texte": "Et toi, tu saurais rentrer chez toi sans GPS ?",
+   "visuel": "duo",
+   "mot_cle": "rentrer"
+  }
+ ]
+}
