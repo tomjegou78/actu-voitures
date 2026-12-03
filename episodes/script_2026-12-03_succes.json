@@ -1,0 +1,17 @@
+{
+  "date": "3 décembre",
+  "titre": "Pépite et Gaston",
+  "sujet": "Demander un avis précis pour progresser",
+  "bandeau": "Mindset",
+  "format": "quiz",
+  "decor": "neige",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston, pour progresser plus vite : A, bosser seule dans ton coin, B, demander un avis précis, ou C, attendre d'être parfaite ?"},
+    {"perso": "gaston", "texte": "Réponse dans 3, 2, 1 ! B, un avis précis."},
+    {"perso": "gaston", "texte": "Ne demande pas « c'était bien ? ». Demande : « Quelle est la première chose que je pourrais améliorer ? »"},
+    {"perso": "pepite", "texte": "Et si la réponse pique un peu ?"},
+    {"perso": "gaston", "texte": "Tu dis merci, tu choisis un seul conseil, et tu l'essaies dès demain."},
+    {"perso": "pepite", "texte": "Un seul conseil ? Parfait, je demande à mon garagiste comment devenir plus rapide qu'une fusée !"},
+    {"perso": "pepite", "texte": "Tu avais trouvé ? Dis-le en commentaire !"}
+  ]
+}
