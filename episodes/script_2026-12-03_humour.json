@@ -1,0 +1,18 @@
+{
+  "date": "3 décembre",
+  "titre": "Le sketch du jour",
+  "sujet": "L'horodateur qui refuse de coopérer",
+  "bandeau": "Le sketch du jour",
+  "format": "dialogue",
+  "decor": "pluie",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston, au secours ! L'horodateur vient de me tirer la langue !"},
+    {"perso": "gaston", "texte": "C'est le ticket qui sort. Tu as payé ?"},
+    {"perso": "pepite", "texte": "Il refuse ma carte, mes pièces, et même mon plus beau sourire !"},
+    {"perso": "gaston", "texte": "Tu as tapé ta plaque d'abord ?"},
+    {"perso": "pepite", "texte": "Évidemment ! P, É, P, I, T, E. Et il me répond que je n'existe pas !"},
+    {"perso": "gaston", "texte": "Une plaque, ce n'est pas ton prénom."},
+    {"perso": "pepite", "texte": "Bon, ça y est, deux heures payées ! Pourquoi tu rigoles ?"},
+    {"perso": "gaston", "texte": "Lis le panneau. Gratuit le dimanche. Et toi, tu as déjà payé pour rien ? Dis-le en commentaire !"}
+  ]
+}
