@@ -1,0 +1,19 @@
+{
+ "date": "4 décembre",
+ "titre": "Le plan si alors",
+ "sujet": "Pourquoi nos bonnes résolutions calent",
+ "bandeau": "Psycho en 30 s",
+ "numero": 27,
+ "style": "carnet",
+ "format": "narration",
+ "decor": "nuit",
+ "lignes": [
+  {"perso": "pepite", "texte": "Pourquoi je dis toujours que je vais vérifier mes pneus, et je ne le fais jamais ?", "visuel": "pepite", "effet": "Pfff !", "mot_cle": "jamais"},
+  {"perso": "gaston", "texte": "Parce qu'une envie vague ne donne aucun signal de départ à ton cerveau.", "visuel": "cerveau", "mot_cle": "signal"},
+  {"perso": "gaston", "texte": "Le moment venu, il est pris par autre chose. Et l'idée passe à la trappe.", "visuel": "route", "effet": "Zioum !"},
+  {"perso": "gaston", "texte": "L'astuce des chercheurs : un plan si, alors.", "visuel": "ampoule", "effet": "Clic !", "mot_cle": "alors"},
+  {"perso": "gaston", "texte": "Si je fais le plein dimanche, alors je vérifie la pression.", "visuel": "chrono", "mot_cle": "dimanche"},
+  {"perso": "gaston", "texte": "La situation devient un déclencheur. Dans les études, ces plans aident nettement à passer à l'action.", "visuel": "duo", "mot_cle": "déclencheur"},
+  {"perso": "pepite", "texte": "Et toi, quelle résolution tu vas brancher sur un si, alors ?", "visuel": "pepite", "mot_cle": "résolution"}
+ ]
+}
