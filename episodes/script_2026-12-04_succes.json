@@ -1,0 +1,15 @@
+{
+  "date": "4 décembre",
+  "titre": "Pépite & Gaston",
+  "sujet": "Rendre la bonne habitude facile à voir",
+  "bandeau": "Mindset",
+  "format": "flash",
+  "decor": "nuit",
+  "lignes": [
+    {"perso": "pepite", "texte": "Près de 40 % de ce qu'on fait chaque jour, c'est du pilote automatique ?!"},
+    {"perso": "gaston", "texte": "Oui, ce sont nos habitudes. Alors règle ton décor, pas ta volonté."},
+    {"perso": "pepite", "texte": "Genre, mon livre posé sur l'oreiller et mon téléphone dans l'entrée ?"},
+    {"perso": "gaston", "texte": "Exactement. Le bon geste en vue, le mauvais hors de portée. Ce soir."},
+    {"perso": "pepite", "texte": "Et toi, tu poses quoi en vue ce soir ? Dis-le en commentaire !"}
+  ]
+}
