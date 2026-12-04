@@ -1,0 +1,17 @@
+{
+  "date": "4 décembre",
+  "titre": "Le saviez-vous ?",
+  "sujet": "La vraie couleur de l'ours polaire",
+  "bandeau": "Le saviez-vous ?",
+  "format": "quiz",
+  "decor": "neige",
+  "lignes": [
+    {"perso": "pepite", "texte": "Sous sa fourrure, l'ours polaire a la peau de quelle couleur ? A rose, B blanche ou C noire ?"},
+    {"perso": "gaston", "texte": "Réponse dans 3, 2, 1 ! C, noire !"},
+    {"perso": "pepite", "texte": "Noire ?! Mais il est tout blanc, je l'ai vu à la télé !"},
+    {"perso": "gaston", "texte": "Ses poils sont transparents. Ils renvoient la lumière, alors on les voit blancs. Et sa peau noire garde la chaleur du soleil."},
+    {"perso": "pepite", "texte": "Donc c'est comme moi sous la neige : une carrosserie rouge cachée sous du blanc !"},
+    {"perso": "gaston", "texte": "Toi, tu fonds au premier rayon de soleil."},
+    {"perso": "pepite", "texte": "Tu avais trouvé ? Dis-le en commentaire !"}
+  ]
+}
