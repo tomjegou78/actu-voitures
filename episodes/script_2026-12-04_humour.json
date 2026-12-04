@@ -1,0 +1,16 @@
+{
+  "date": "4 décembre",
+  "titre": "Le sketch du jour",
+  "sujet": "Le tunnel de lavage qui chatouille",
+  "bandeau": "Le sketch du jour",
+  "format": "dialogue",
+  "decor": "campagne",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston, au secours ! Deux monstres poilus géants viennent de me faire un câlin !"},
+    {"perso": "gaston", "texte": "C'est le lavage automatique. Ce sont des rouleaux."},
+    {"perso": "pepite", "texte": "Ils m'ont chatouillé les rétros, j'ai ri pendant trois minutes ! Et la mousse rose, ça se mange ?"},
+    {"perso": "gaston", "texte": "Non. Tu avais bien rentré ton antenne ?"},
+    {"perso": "pepite", "texte": "Mon antenne ? Attends, c'est pour ça que le rouleau me fait coucou avec un petit bâton ?"},
+    {"perso": "gaston", "texte": "Oui. C'est ton antenne. Et toi, tu as déjà perdu quoi au lavage ? Dis-le en commentaire !"}
+  ]
+}
