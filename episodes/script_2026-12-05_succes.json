@@ -1,0 +1,19 @@
+{
+  "date": "5 décembre",
+  "titre": "Pépite et Gaston",
+  "sujet": "Dix pages par jour, douze livres par an",
+  "bandeau": "Mindset",
+  "format": "dialogue",
+  "decor": "coucher",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston, j'ai acheté dix livres cette année. J'en ai fini zéro !"},
+    {"perso": "gaston", "texte": "Tu vises trop gros. Lis juste dix pages par jour."},
+    {"perso": "pepite", "texte": "Dix pages ? Mais c'est rien du tout, ça !"},
+    {"perso": "gaston", "texte": "Dix pages par jour, ça fait plus de trois mille six cents pages par an."},
+    {"perso": "pepite", "texte": "Attends, ça fait une douzaine de livres de trois cents pages !"},
+    {"perso": "gaston", "texte": "Exactement. Pose ton livre sur ton oreiller, et lis avant de dormir."},
+    {"perso": "gaston", "texte": "Et si tu rates un soir, pas grave. Tu reprends le lendemain."},
+    {"perso": "pepite", "texte": "Ce soir je commence. Par le manuel de mon autoradio !"},
+    {"perso": "pepite", "texte": "Et toi, tu lis quoi en ce moment ? Dis-le en commentaire !"}
+  ]
+}
