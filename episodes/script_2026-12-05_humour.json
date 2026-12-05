@@ -1,0 +1,18 @@
+{
+  "date": "5 décembre",
+  "titre": "Pépite et Gaston",
+  "sujet": "Les clés enfermées sous la pluie",
+  "bandeau": "Le sketch du jour",
+  "format": "dialogue",
+  "decor": "pluie",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston, au secours ! Mon conducteur a enfermé ses clés dans moi !"},
+    {"perso": "gaston", "texte": "Sous la pluie, en plus. Classique."},
+    {"perso": "pepite", "texte": "Ça fait dix minutes qu'il tire sur la poignée en me parlant tout doucement, comme à un chat."},
+    {"perso": "gaston", "texte": "Et ça marche ?"},
+    {"perso": "pepite", "texte": "Non, mais j'ai appris qu'il s'appelle Bernard et qu'il a peur des pigeons."},
+    {"perso": "gaston", "texte": "Il n'a pas un double ?"},
+    {"perso": "pepite", "texte": "Si ! Il vient d'appeler chez lui pour savoir où il est. Réponse : dans ma boîte à gants !"},
+    {"perso": "pepite", "texte": "Et toi, t'as déjà enfermé tes clés dans ta voiture ? Raconte en commentaire !"}
+  ]
+}
