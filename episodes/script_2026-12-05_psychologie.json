@@ -1,0 +1,57 @@
+{
+ "date": "5 décembre",
+ "titre": "L'effet cocktail party",
+ "sujet": "Pourquoi on entend son prénom dans le bruit",
+ "bandeau": "Psycho en 30 s",
+ "numero": 28,
+ "style": "carnet",
+ "format": "narration",
+ "decor": "nuit",
+ "lignes": [
+  {
+   "perso": "pepite",
+   "texte": "Radio à fond, tout le monde parle, et pourtant j'entends mon prénom à l'arrière. Comment ?",
+   "visuel": "route",
+   "effet": "Hein ?",
+   "mot_cle": "prénom"
+  },
+  {
+   "perso": "gaston",
+   "texte": "C'est l'effet cocktail party. Ton cerveau filtre tout le bruit pour suivre une seule voix.",
+   "visuel": "cerveau",
+   "mot_cle": "filtre"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Mais il garde une sentinelle qui surveille le reste, en cachette.",
+   "visuel": "alerte",
+   "mot_cle": "sentinelle"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Ton prénom compte tellement pour toi qu'elle sonne l'alarme dès qu'il passe.",
+   "visuel": "chrono",
+   "effet": "Ding !",
+   "mot_cle": "alarme"
+  },
+  {
+   "perso": "gaston",
+   "texte": "En laboratoire, environ une personne sur trois repère son prénom dans une conversation qu'elle n'écoutait pas.",
+   "visuel": "duo",
+   "mot_cle": "trois"
+  },
+  {
+   "perso": "gaston",
+   "texte": "L'astuce : pour parler à un conducteur concentré, commence par son prénom.",
+   "visuel": "ampoule",
+   "effet": "Clic !",
+   "mot_cle": "prénom"
+  },
+  {
+   "perso": "pepite",
+   "texte": "Et toi, ton cerveau t'a déjà fait le coup ?",
+   "visuel": "pepite",
+   "mot_cle": "cerveau"
+  }
+ ]
+}
