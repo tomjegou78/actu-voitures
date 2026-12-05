@@ -1,0 +1,15 @@
+{
+  "date": "5 décembre",
+  "titre": "Pépite & Gaston",
+  "sujet": "La Terre tourne à 1 670 km/h",
+  "bandeau": "Le saviez-vous ?",
+  "format": "flash",
+  "decor": "campagne",
+  "lignes": [
+    {"perso": "gaston", "texte": "Pépite, là, tout de suite, tu files à plus de mille kilomètres heure."},
+    {"perso": "pepite", "texte": "Quoi ?! Je suis garée, mon moteur est éteint !"},
+    {"perso": "gaston", "texte": "C'est la Terre qui tourne. À l'équateur, elle fait 1 670 kilomètres heure. Chez nous, environ 1 100."},
+    {"perso": "pepite", "texte": "Et personne ne me met d'amende pour excès de vitesse ?"},
+    {"perso": "gaston", "texte": "La planète entière roule avec toi. Et toi, tu l'aurais deviné ? Dis-le en commentaire !"}
+  ]
+}
