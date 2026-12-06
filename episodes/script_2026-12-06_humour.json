@@ -1,0 +1,16 @@
+{
+  "date": "6 décembre",
+  "titre": "Pépite et Gaston",
+  "sujet": "L'autoradio bloqué sur Noël",
+  "bandeau": "Le sketch du jour",
+  "format": "dialogue",
+  "decor": "neige",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston, au secours ! Mon autoradio est bloqué sur une chanson de Noël !"},
+    {"perso": "gaston", "texte": "Depuis quand ?"},
+    {"perso": "pepite", "texte": "Depuis ce matin ! Des clochettes, ding, ding, ding ! J'ai tout essayé, même éteindre la radio !"},
+    {"perso": "gaston", "texte": "Pépite. Ta radio est éteinte. Ce sont tes chaînes neige."},
+    {"perso": "pepite", "texte": "Mes chaînes ?! Oh. Bon, ben je suis une voiture musicale, maintenant. Ding !"},
+    {"perso": "gaston", "texte": "Et ta voiture, elle fait quel bruit bizarre ? Dis-le en commentaire."}
+  ]
+}
