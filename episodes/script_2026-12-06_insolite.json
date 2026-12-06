@@ -1,0 +1,18 @@
+{
+  "date": "6 décembre",
+  "titre": "Le saviez-vous ?",
+  "sujet": "Le premier essuie-glace marchait à la main",
+  "bandeau": "Le saviez-vous ?",
+  "format": "dialogue",
+  "decor": "pluie",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston ! Avant, les essuie-glaces se tournaient à la main ?!"},
+    {"perso": "gaston", "texte": "Oui. Le premier brevet date de 1903, aux États-Unis."},
+    {"perso": "pepite", "texte": "N'importe quoi ! Et le conducteur, il sortait sous la pluie ?"},
+    {"perso": "gaston", "texte": "Non. Il tirait un levier depuis l'intérieur. La raclette en caoutchouc balayait la vitre."},
+    {"perso": "pepite", "texte": "Et qui a eu cette idée géniale ?"},
+    {"perso": "gaston", "texte": "Une inventrice. Elle avait vu un chauffeur de tramway ouvrir sa fenêtre en pleine tempête pour y voir clair."},
+    {"perso": "pepite", "texte": "Un levier pour la pluie ? Moi j'ai fait mieux : je cligne des phares !"},
+    {"perso": "gaston", "texte": "Et toi, tu aurais tenu combien de coups de levier ? Dis-le en commentaire !"}
+  ]
+}
