@@ -1,0 +1,19 @@
+{
+ "date": "6 décembre",
+ "titre": "L'aversion à la perte",
+ "sujet": "Pourquoi perdre dix euros fait si mal",
+ "bandeau": "Psycho en 30 s",
+ "numero": 29,
+ "style": "carnet",
+ "format": "narration",
+ "decor": "nuit",
+ "lignes": [
+  {"perso": "pepite", "texte": "J'ai payé dix euros de parking pour rien. Ma journée est gâchée !", "visuel": "pepite", "effet": "Bam !", "mot_cle": "gâchée"},
+  {"perso": "gaston", "texte": "Pourtant, trouver dix euros t'aurait juste fait sourire.", "visuel": "route", "mot_cle": "sourire"},
+  {"perso": "gaston", "texte": "C'est l'aversion à la perte. Ton cerveau pèse plus lourd ce qu'il perd que ce qu'il gagne.", "visuel": "cerveau", "mot_cle": "perte"},
+  {"perso": "gaston", "texte": "Les chercheurs l'ont mesuré : une perte pèse environ deux fois plus qu'un gain de même taille.", "visuel": "alerte", "effet": "Ouch !", "mot_cle": "deux"},
+  {"perso": "gaston", "texte": "Résultat, on refuse parfois une bonne affaire juste par peur de perdre un peu.", "visuel": "chrono", "mot_cle": "peur"},
+  {"perso": "gaston", "texte": "L'astuce : avant de dire non, pose le gain et la perte côte à côte, à froid.", "visuel": "ampoule", "effet": "Clic !", "mot_cle": "gain"},
+  {"perso": "pepite", "texte": "Et toi, quelle petite perte t'a gâché toute une journée ?", "visuel": "duo", "mot_cle": "journée"}
+ ]
+}
