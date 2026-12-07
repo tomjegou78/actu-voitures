@@ -1,0 +1,18 @@
+{
+  "date": "7 décembre",
+  "titre": "Pépite et Gaston",
+  "sujet": "L'autre file avance toujours plus vite",
+  "bandeau": "Le sketch du jour",
+  "format": "dialogue",
+  "decor": "coucher",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston, c'est pas juste ! L'autre file avance encore plus vite !"},
+    {"perso": "gaston", "texte": "Reste dans ta file."},
+    {"perso": "pepite", "texte": "Trop tard, je change ! Clignotant, hop ! Et voilà, maintenant c'est l'autre file qui roule !"},
+    {"perso": "gaston", "texte": "Évidemment."},
+    {"perso": "pepite", "texte": "Je rechange ! Gauche, droite, gauche ! Douze changements de file en dix minutes, record battu !"},
+    {"perso": "gaston", "texte": "Et tu as gagné combien de mètres ?"},
+    {"perso": "pepite", "texte": "Trois ! Oh, regarde, cette file-là est complètement vide ! Je fonce !"},
+    {"perso": "gaston", "texte": "C'est la sortie de la déchetterie. Et toi, tu changes de file dans les bouchons ? Avoue en commentaire."}
+  ]
+}
