@@ -1,0 +1,17 @@
+{
+  "date": "7 décembre",
+  "titre": "Le saviez-vous ?",
+  "sujet": "Le colibri, champion du battement d'ailes",
+  "bandeau": "Le saviez-vous ?",
+  "format": "quiz",
+  "decor": "campagne",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston, un colibri bat des ailes combien de fois par seconde ? A : 8, B : 80, ou C : 800 ?"},
+    {"perso": "gaston", "texte": "Réponse dans 3, 2, 1 ! B : jusqu'à 80 fois par seconde chez les plus petits."},
+    {"perso": "pepite", "texte": "Quatre-vingts ? Impossible, on ne verrait même plus ses ailes !"},
+    {"perso": "gaston", "texte": "Exactement. Ça va si vite qu'on ne voit qu'un flou. Et ça bourdonne, d'où son nom anglais : l'oiseau qui bourdonne."},
+    {"perso": "gaston", "texte": "Grâce à ça, il fait du surplace devant les fleurs. Et il sait même voler en marche arrière !"},
+    {"perso": "pepite", "texte": "La marche arrière ? Moi, il me faut trois manœuvres pour un créneau !"},
+    {"perso": "pepite", "texte": "Tu avais trouvé ? Dis-le en commentaire !"}
+  ]
+}
