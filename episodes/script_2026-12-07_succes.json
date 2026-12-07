@@ -1,0 +1,17 @@
+{
+  "date": "7 décembre",
+  "titre": "Pépite & Gaston",
+  "sujet": "Imaginer les obstacles, pas que la réussite",
+  "bandeau": "Mindset",
+  "format": "quiz",
+  "decor": "nuit",
+  "lignes": [
+    {"perso": "pepite", "texte": "Quiz ! Pour réaliser un rêve, tu imagines quoi ? A, la réussite. B, les obstacles. C, rien du tout ?"},
+    {"perso": "gaston", "texte": "Réponse dans 3, 2, 1 ! B : les obstacles. En plus du rêve."},
+    {"perso": "pepite", "texte": "Les obstacles ? C'est pas très motivant, ça !"},
+    {"perso": "gaston", "texte": "Rêver seulement de la réussite, c'est agréable. Mais des études montrent qu'on fait alors moins d'efforts."},
+    {"perso": "gaston", "texte": "Ce soir, fais trois étapes : ton rêve, ton obstacle principal, et ton plan pour le passer."},
+    {"perso": "pepite", "texte": "Mon rêve, le rallye. Mon obstacle, je cale en côte. Mon plan : que des descentes !"},
+    {"perso": "pepite", "texte": "Tu avais trouvé ? Dis-le en commentaire !"}
+  ]
+}
