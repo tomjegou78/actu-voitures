@@ -1,0 +1,57 @@
+{
+ "date": "7 décembre",
+ "titre": "L'effet IKEA",
+ "sujet": "Pourquoi on adore ce qu'on a bricolé soi-même",
+ "bandeau": "Psycho en 30 s",
+ "numero": 30,
+ "style": "carnet",
+ "format": "narration",
+ "decor": "nuit",
+ "lignes": [
+  {
+   "perso": "pepite",
+   "texte": "Pourquoi ma vieille voiture bricolée vaut une fortune à mes yeux ?",
+   "visuel": "pepite",
+   "mot_cle": "fortune"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Ça a un nom : l'effet IKEA.",
+   "visuel": "duo",
+   "effet": "Clac !",
+   "mot_cle": "IKEA"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Des chercheurs de Harvard ont fait monter des meubles en kit à des volontaires.",
+   "visuel": "chrono",
+   "mot_cle": "Harvard"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Résultat : ils étaient prêts à payer bien plus cher pour leur propre meuble.",
+   "visuel": "cerveau",
+   "effet": "Bam !",
+   "mot_cle": "cher"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Ton cerveau mélange l'effort fourni et la valeur réelle de l'objet.",
+   "visuel": "alerte",
+   "mot_cle": "effort"
+  },
+  {
+   "perso": "gaston",
+   "texte": "L'astuce : avant de vendre ta voiture, demande un prix à un regard neutre.",
+   "visuel": "ampoule",
+   "effet": "Clic !",
+   "mot_cle": "neutre"
+  },
+  {
+   "perso": "pepite",
+   "texte": "Et toi, quel objet tu refuses de vendre parce que tu l'as fait toi-même ?",
+   "visuel": "duo",
+   "mot_cle": "toi-même"
+  }
+ ]
+}
