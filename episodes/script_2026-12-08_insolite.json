@@ -1,0 +1,15 @@
+{
+  "date": "8 décembre",
+  "titre": "Le saviez-vous ?",
+  "sujet": "La grenouille qui gèle tout l'hiver",
+  "bandeau": "Le saviez-vous ?",
+  "format": "flash",
+  "decor": "neige",
+  "lignes": [
+    {"perso": "gaston", "texte": "Cette grenouille gèle tout l'hiver, et elle revit au printemps."},
+    {"perso": "pepite", "texte": "Gelée ? Comme un glaçon ? N'importe quoi !"},
+    {"perso": "gaston", "texte": "La grenouille des bois, en Alaska. Plus de cœur qui bat, plus de souffle. Son sucre protège ses cellules."},
+    {"perso": "gaston", "texte": "Au dégel, son cœur repart. Puis son cerveau. Puis ses pattes."},
+    {"perso": "pepite", "texte": "Moi aussi je redémarre lentement le matin ! Et toi, tu tiendrais combien de mois au congélateur ? Dis-le en commentaire !"}
+  ]
+}
