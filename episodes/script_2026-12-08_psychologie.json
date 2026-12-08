@@ -1,0 +1,18 @@
+{
+ "date": "8 décembre",
+ "titre": "Le biais de confirmation",
+ "sujet": "Pourquoi on ne lit que ce qui nous arrange",
+ "bandeau": "Psycho en 30 s",
+ "numero": 30,
+ "style": "carnet",
+ "format": "narration",
+ "decor": "nuit",
+ "lignes": [
+  {"perso": "pepite", "texte": "J'ai choisi ma nouvelle voiture, et tous les avis que je lis disent qu'elle est parfaite !", "visuel": "pepite", "mot_cle": "parfaite"},
+  {"perso": "gaston", "texte": "Tous ? Ou seulement ceux que tu as cherchés ?", "visuel": "alerte", "effet": "Bam !", "mot_cle": "cherchés"},
+  {"perso": "gaston", "texte": "Ton cerveau adore avoir raison. Il fonce vers les preuves qui confirment ton idée.", "visuel": "cerveau", "effet": "Zioum !", "mot_cle": "raison"},
+  {"perso": "gaston", "texte": "Et il zappe celles qui la contredisent. Les chercheurs appellent ça le biais de confirmation.", "visuel": "route", "mot_cle": "confirmation"},
+  {"perso": "gaston", "texte": "L'astuce : avant de décider, cherche exprès trois avis négatifs.", "visuel": "ampoule", "effet": "Clic !", "mot_cle": "négatifs"},
+  {"perso": "pepite", "texte": "Aïe, ça pique. Et toi, tu lis aussi seulement ce qui t'arrange ?", "visuel": "duo", "mot_cle": "arrange"}
+ ]
+}
