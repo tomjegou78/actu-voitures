@@ -1,0 +1,15 @@
+{
+  "date": "8 décembre",
+  "titre": "Pépite et Gaston",
+  "sujet": "Marcher pour débloquer ses idées",
+  "bandeau": "Mindset",
+  "format": "flash",
+  "decor": "coucher",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston, une heure devant ma feuille, zéro idée !"},
+    {"perso": "gaston", "texte": "Lève-toi et va marcher. Dans une étude de Stanford, les gens en marche trouvaient environ 60 % d'idées en plus."},
+    {"perso": "pepite", "texte": "Soixante pour cent ? Juste en bougeant les roues ?"},
+    {"perso": "gaston", "texte": "Dix minutes de marche, un carnet en poche, et tu notes tout ce qui vient."},
+    {"perso": "pepite", "texte": "Ok, je fais un tour du quartier ! Et toi, tes meilleures idées, elles arrivent où ? Dis-le en commentaire !"}
+  ]
+}
