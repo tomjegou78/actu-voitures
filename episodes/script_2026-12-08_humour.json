@@ -1,0 +1,34 @@
+{
+  "date": "8 décembre",
+  "titre": "Pépite et Gaston",
+  "sujet": "Pépite gonflée comme une montgolfière",
+  "bandeau": "Le sketch du jour",
+  "format": "dialogue",
+  "decor": "nuit",
+  "lignes": [
+    {
+      "perso": "pepite",
+      "texte": "Gaston ! Au secours, je m'envole !"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Tu as encore joué avec le gonfleur de la station ?"
+    },
+    {
+      "perso": "pepite",
+      "texte": "Juste un peu ! L'écran disait deux bars, moi j'ai compris deux cents !"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Deux cents bars ? Tu es une montgolfière."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Je survole la boulangerie ! Fais quelque chose !"
+    },
+    {
+      "perso": "gaston",
+      "texte": "D'accord. Ramène deux croissants. Et vous, vos pneus, c'est combien de bars ? En commentaire !"
+    }
+  ]
+}
