@@ -1,0 +1,19 @@
+{
+ "date": "9 décembre",
+ "titre": "Le créneau raté sous les regards",
+ "sujet": "Pourquoi on rate son créneau quand on regarde",
+ "bandeau": "Psycho en 30 s",
+ "numero": 32,
+ "style": "carnet",
+ "format": "narration",
+ "decor": "nuit",
+ "lignes": [
+  {"perso": "pepite", "texte": "Pourquoi je rate toujours mon créneau quand quelqu'un me regarde ?", "visuel": "pepite", "mot_cle": "regarde", "effet": "Scrouitch !"},
+  {"perso": "gaston", "texte": "Sous le regard des autres, ton cerveau passe en mode alerte.", "visuel": "cerveau", "mot_cle": "alerte", "effet": "Zioum !"},
+  {"perso": "gaston", "texte": "Pour une tâche facile, ça t'aide, tu vas plus vite.", "visuel": "route", "mot_cle": "facile"},
+  {"perso": "gaston", "texte": "Mais pour un geste délicat, comme un créneau, tu deviens maladroit.", "visuel": "alerte", "mot_cle": "maladroit", "effet": "Bam !"},
+  {"perso": "gaston", "texte": "Les psychologues appellent ça la facilitation sociale.", "visuel": "gaston", "mot_cle": "facilitation"},
+  {"perso": "gaston", "texte": "L'astuce : entraîne-toi seul, jusqu'à ce que le geste devienne automatique.", "visuel": "ampoule", "mot_cle": "automatique"},
+  {"perso": "pepite", "texte": "Et toi, tu rates tout quand on te regarde ?", "visuel": "duo", "mot_cle": "regarde"}
+ ]
+}
