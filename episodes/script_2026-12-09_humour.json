@@ -1,0 +1,18 @@
+{
+  "date": "9 décembre",
+  "titre": "Pépite et Gaston",
+  "sujet": "La dernière place du parking avant Noël",
+  "bandeau": "Le sketch du jour",
+  "format": "dialogue",
+  "decor": "neige",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston ! Quarante minutes que je tourne, il n'y a plus une seule place !"},
+    {"perso": "gaston", "texte": "Normal. Samedi avant Noël. Tout le monde fait ses cadeaux."},
+    {"perso": "pepite", "texte": "Là ! Une place libre, juste devant l'entrée ! Je fonce !"},
+    {"perso": "gaston", "texte": "Pépite. Il y a un cône dessus."},
+    {"perso": "pepite", "texte": "Je le pousse tout doucement. Hop ! Garée comme une reine !"},
+    {"perso": "gaston", "texte": "Bravo. Lis le panneau."},
+    {"perso": "pepite", "texte": "« Réservé au traîneau » ? Il vient une fois par an, il peut bien se garer ailleurs !"},
+    {"perso": "gaston", "texte": "Retourne-toi. Huit rennes te fixent. Et toi, tu aurais rendu la place ? Dis-le en commentaire !"}
+  ]
+}
