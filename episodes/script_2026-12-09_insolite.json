@@ -1,0 +1,18 @@
+{
+  "date": "9 décembre",
+  "titre": "Le saviez-vous ?",
+  "sujet": "Sur la Lune, les traces de pas restent",
+  "bandeau": "Le saviez-vous ?",
+  "format": "dialogue",
+  "decor": "nuit",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston ! Il paraît que les traces de pas sur la Lune sont toujours là ?"},
+    {"perso": "gaston", "texte": "C'est vrai. Les empreintes des astronautes y sont encore, plus de cinquante ans après."},
+    {"perso": "pepite", "texte": "Impossible ! Chez nous, la moindre averse efface mes traces de pneus !"},
+    {"perso": "gaston", "texte": "Sur la Lune, il n'y a presque pas d'atmosphère. Donc pas de vent et pas de pluie."},
+    {"perso": "pepite", "texte": "Alors rien ne les efface jamais ?"},
+    {"perso": "gaston", "texte": "Seulement de minuscules poussières venues de l'espace. Elles devraient tenir des millions d'années."},
+    {"perso": "pepite", "texte": "Génial ! Moi je veux y aller faire un dérapage, pour que tout le monde l'admire !"},
+    {"perso": "pepite", "texte": "Et toi, tu laisserais quelle trace sur la Lune ? Dis-le en commentaire !"}
+  ]
+}
