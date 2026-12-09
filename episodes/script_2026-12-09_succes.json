@@ -1,0 +1,42 @@
+{
+  "date": "9 décembre",
+  "titre": "Pépite et Gaston",
+  "sujet": "Un binôme pour tenir ses objectifs",
+  "bandeau": "Mindset",
+  "format": "dialogue",
+  "decor": "pluie",
+  "lignes": [
+    {
+      "perso": "pepite",
+      "texte": "Gaston, j'ai lâché le sport trois fois ce mois-ci. Je suis nulle ?"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Non. Tu es juste seule. Trouve-toi un binôme et dis-lui ton objectif, avec une date."
+    },
+    {
+      "perso": "pepite",
+      "texte": "D'accord : courir deux fois par semaine jusqu'à Noël. Et après ?"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Chaque dimanche, un message de deux lignes : ce que tu as fait, ce que tu prévois."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Et si je n'ai rien fait ?"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Tu le dis, sans honte. Ton binôme t'aide à repartir, il ne te juge pas."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Alors c'est toi, mon binôme ! Rendez-vous dimanche ?"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Dimanche, sans faute. Et toi, c'est qui ton binôme ? Dis-le en commentaire !"
+    }
+  ]
+}
