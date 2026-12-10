@@ -1,0 +1,38 @@
+{
+  "date": "10 décembre",
+  "titre": "Le saviez-vous ?",
+  "sujet": "L'animal qui ne sait pas sauter",
+  "bandeau": "Le saviez-vous ?",
+  "format": "quiz",
+  "decor": "campagne",
+  "lignes": [
+    {
+      "perso": "pepite",
+      "texte": "Gaston, quel animal est incapable de sauter ? Le kangourou, l'éléphant ou le lapin ? A, B ou C ?"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Réponse dans 3, 2, 1 ! B, l'éléphant. Il ne peut jamais décoller ses quatre pattes du sol."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Quoi ? Un animal aussi costaud qui ne saute même pas une flaque ?"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Justement. Il pèse plusieurs tonnes, et les os de ses pattes pointent tout droit vers le bas. Parfait pour porter, pas pour rebondir."
+    },
+    {
+      "perso": "gaston",
+      "texte": "Même pressé, il ne galope pas : il marche très vite, autour de 20 kilomètres à l'heure."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Comme toi sur les dos d'âne, en fait ! Quatre roues collées au sol."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Tu avais trouvé ? Dis-le en commentaire !"
+    }
+  ]
+}
