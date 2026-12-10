@@ -1,0 +1,17 @@
+{
+  "date": "10 décembre",
+  "titre": "Pépite & Gaston",
+  "sujet": "Se poser des questions pour mieux retenir",
+  "bandeau": "Mindset",
+  "format": "quiz",
+  "decor": "campagne",
+  "lignes": [
+    {"perso": "pepite", "texte": "Quiz ! Pour retenir une leçon : A, la relire trois fois. B, la surligner. C, te poser des questions ?"},
+    {"perso": "gaston", "texte": "Réponse dans 3, 2, 1 ! C : te poser des questions."},
+    {"perso": "pepite", "texte": "Quoi ? Mais quand je relis, j'ai l'impression de tout savoir !"},
+    {"perso": "gaston", "texte": "Justement, ce n'est qu'une impression. Ce qui fait retenir, c'est d'aller chercher la réponse dans ta tête."},
+    {"perso": "gaston", "texte": "Ce soir, ferme ton cahier. Écris de mémoire ce que tu as retenu, puis vérifie. Dix minutes suffisent."},
+    {"perso": "pepite", "texte": "D'accord ! Première question : qui roule le plus lentement de la campagne ? Gaston !"},
+    {"perso": "pepite", "texte": "Tu avais trouvé ? Dis-le en commentaire !"}
+  ]
+}
