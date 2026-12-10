@@ -1,0 +1,57 @@
+{
+ "date": "10 décembre",
+ "titre": "La tâche pas finie qui tourne en boucle",
+ "sujet": "Pourquoi une tâche pas finie nous obsède",
+ "bandeau": "Psycho en 30 s",
+ "numero": 33,
+ "style": "carnet",
+ "format": "narration",
+ "decor": "nuit",
+ "lignes": [
+  {
+   "perso": "pepite",
+   "texte": "Pourquoi ce rendez-vous au garage pas encore pris me trotte dans la tête toute la journée ?",
+   "visuel": "alerte",
+   "effet": "Bzzz !",
+   "mot_cle": "garage"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Parce que ton cerveau déteste les tâches pas finies.",
+   "visuel": "cerveau",
+   "mot_cle": "finies"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Il les garde ouvertes, comme des onglets, et te les rappelle sans arrêt.",
+   "visuel": "cerveau",
+   "effet": "Clic !",
+   "mot_cle": "onglets"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Même quand tu essaies de te concentrer sur la route.",
+   "visuel": "route",
+   "mot_cle": "route"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Des chercheurs l'ont montré : écrire un plan précis suffit à calmer ces pensées.",
+   "visuel": "ampoule",
+   "mot_cle": "plan"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Alors note quoi, quand et comment. Ton cerveau range ça dans les choses réglées.",
+   "visuel": "chrono",
+   "effet": "Bam !",
+   "mot_cle": "réglées"
+  },
+  {
+   "perso": "pepite",
+   "texte": "Et toi, c'est quoi la tâche qui tourne dans ta tête ?",
+   "visuel": "duo",
+   "mot_cle": "tâche"
+  }
+ ]
+}
