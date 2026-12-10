@@ -1,0 +1,34 @@
+{
+  "date": "10 décembre",
+  "titre": "Pépite & Gaston",
+  "sujet": "Les phares oubliés toute la nuit",
+  "bandeau": "Le sketch du jour",
+  "format": "dialogue",
+  "decor": "nuit",
+  "lignes": [
+    {
+      "perso": "pepite",
+      "texte": "Gaston ! Mon conducteur m'a oublié les phares allumés !"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Depuis quand ?"
+    },
+    {
+      "perso": "pepite",
+      "texte": "Depuis hier soir ! J'éclaire le mur du garage depuis douze heures, il n'a rien demandé, le pauvre !"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Ta batterie va être à plat."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Trop tard, je suis en mode économie. Je viens d'éteindre mon phare gauche pour garder le droit. Et toi, c'est quoi ton secret ?"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Moi, j'ai trente ans : mes phares font la sieste tout seuls. Et vous, déjà oublié vos phares ? Dites-le en commentaire !"
+    }
+  ]
+}
