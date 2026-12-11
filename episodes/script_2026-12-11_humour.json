@@ -1,0 +1,18 @@
+{
+  "date": "11 décembre",
+  "titre": "Le sketch du jour",
+  "sujet": "Le radar de recul qui panique pour rien",
+  "bandeau": "Le sketch du jour",
+  "format": "dialogue",
+  "decor": "pluie",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston, au secours ! Mon radar de recul bipe comme un fou !"},
+    {"perso": "gaston", "texte": "Il y a un obstacle derrière toi ?"},
+    {"perso": "pepite", "texte": "Une feuille morte. Puis une goutte de pluie. Puis un pigeon qui m'a regardée de travers."},
+    {"perso": "gaston", "texte": "Ton radar est un peu anxieux. Respire."},
+    {"perso": "pepite", "texte": "Là, il fait bip bip bip sans arrêt ! Je ne bouge plus d'un millimètre !"},
+    {"perso": "gaston", "texte": "Tu es à l'arrêt depuis dix minutes, Pépite."},
+    {"perso": "pepite", "texte": "Alors c'est quoi, ce bip ? Un fantôme ?"},
+    {"perso": "gaston", "texte": "Non. C'est moi. Je suis garé collé à toi depuis ce matin. Et toi, ton radar bipe pour quoi ? Dis-le en commentaire !"}
+  ]
+}
