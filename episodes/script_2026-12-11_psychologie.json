@@ -1,0 +1,56 @@
+{
+ "date": "11 décembre",
+ "titre": "Le biais rétrospectif",
+ "sujet": "Pourquoi on dit toujours je le savais",
+ "bandeau": "Psycho en 30 s",
+ "numero": 34,
+ "style": "carnet",
+ "format": "narration",
+ "decor": "nuit",
+ "lignes": [
+  {
+   "perso": "pepite",
+   "texte": "On a raté la sortie et je le savais ! Il fallait tourner à gauche !",
+   "visuel": "route",
+   "effet": "Zioum !",
+   "mot_cle": "savais"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Tu le savais vraiment ? Ou seulement maintenant ?",
+   "visuel": "gaston",
+   "mot_cle": "maintenant"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Une fois le résultat connu, ton cerveau réécrit tes souvenirs.",
+   "visuel": "cerveau",
+   "effet": "Clic !",
+   "mot_cle": "souvenirs"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Tout semble évident après coup. C'est le biais rétrospectif.",
+   "visuel": "alerte",
+   "mot_cle": "rétrospectif"
+  },
+  {
+   "perso": "gaston",
+   "texte": "L'astuce : demande-toi ce qui aurait pu se passer autrement.",
+   "visuel": "ampoule",
+   "effet": "Bam !",
+   "mot_cle": "autrement"
+  },
+  {
+   "perso": "gaston",
+   "texte": "Tu verras que ce n'était pas si facile à prévoir.",
+   "visuel": "chrono",
+   "mot_cle": "prévoir"
+  },
+  {
+   "perso": "pepite",
+   "texte": "Bon d'accord. Et toi, tu dis souvent je le savais ?",
+   "visuel": "duo"
+  }
+ ]
+}
