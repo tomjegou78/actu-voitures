@@ -1,0 +1,15 @@
+{
+  "date": "11 décembre",
+  "titre": "Pépite et Gaston",
+  "sujet": "Trois priorités par jour, pas vingt",
+  "bandeau": "Mindset",
+  "format": "flash",
+  "decor": "coucher",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston ! Ma liste du jour a vingt tâches et j'en finis aucune !"},
+    {"perso": "gaston", "texte": "Normal. Ta mémoire de travail garde environ quatre infos à la fois."},
+    {"perso": "pepite", "texte": "Quatre ? Mon réservoir est plus grand que mon cerveau !"},
+    {"perso": "gaston", "texte": "Alors chaque matin, écris trois priorités. Tu finis celles-là d'abord."},
+    {"perso": "pepite", "texte": "Et toi, c'est quoi tes trois priorités demain ? Dis-le en commentaire !"}
+  ]
+}
