@@ -1,0 +1,15 @@
+{
+  "date": "11 décembre",
+  "titre": "Le saviez-vous ?",
+  "sujet": "Ton cœur bat 100 000 fois par jour",
+  "bandeau": "Le saviez-vous ?",
+  "format": "flash",
+  "decor": "coucher",
+  "lignes": [
+    {"perso": "gaston", "texte": "Pépite, ton cœur bat environ cent mille fois par jour."},
+    {"perso": "pepite", "texte": "Cent mille ? Même mon compteur n'a pas autant de kilomètres !"},
+    {"perso": "gaston", "texte": "Et à chaque battement, il pousse ton sang dans près de cent mille kilomètres de vaisseaux sanguins, sans jamais s'arrêter."},
+    {"perso": "pepite", "texte": "Plus de deux fois le tour de la Terre ? Et sans jamais faire le plein !"},
+    {"perso": "gaston", "texte": "Et toi, tu savais que ton cœur bossait autant ? Dis-le en commentaire !"}
+  ]
+}
