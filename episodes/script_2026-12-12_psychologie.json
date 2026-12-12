@@ -1,0 +1,19 @@
+{
+ "date": "12 décembre",
+ "titre": "La réactance",
+ "sujet": "Pourquoi un ordre donne envie de désobéir",
+ "bandeau": "Psycho en 30 s",
+ "numero": 35,
+ "style": "carnet",
+ "format": "narration",
+ "decor": "nuit",
+ "lignes": [
+  {"perso": "pepite", "texte": "Pourquoi quand on me dit ralentis, j'ai envie d'accélérer ?", "visuel": "pepite", "effet": "Vroum !", "mot_cle": "accélérer"},
+  {"perso": "gaston", "texte": "C'est la réactance. Ton cerveau déteste qu'on lui retire un choix.", "visuel": "cerveau", "mot_cle": "réactance"},
+  {"perso": "gaston", "texte": "Un ordre sonne comme une menace pour ta liberté.", "visuel": "alerte", "effet": "Bam !", "mot_cle": "liberté"},
+  {"perso": "gaston", "texte": "Alors il veut la récupérer, en faisant pile l'inverse.", "visuel": "route", "mot_cle": "inverse"},
+  {"perso": "gaston", "texte": "Le psychologue Jack Brehm l'a décrit dès 1966.", "visuel": "chrono", "mot_cle": "Brehm"},
+  {"perso": "gaston", "texte": "L'astuce : propose un choix au lieu d'un ordre. On part plus tôt, ou on roule plus cool ?", "visuel": "ampoule", "effet": "Clic !", "mot_cle": "choix"},
+  {"perso": "pepite", "texte": "Et toi, tu fais l'inverse quand on te donne un ordre ?", "visuel": "duo", "mot_cle": "ordre"}
+ ]
+}
