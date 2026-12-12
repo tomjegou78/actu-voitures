@@ -1,0 +1,34 @@
+{
+  "date": "12 décembre",
+  "titre": "Pépite & Gaston",
+  "sujet": "Les chaînes à neige mal montées",
+  "bandeau": "Le sketch du jour",
+  "format": "dialogue",
+  "decor": "neige",
+  "lignes": [
+    {
+      "perso": "pepite",
+      "texte": "Gaston ! Regarde, j'ai enfin mis mes chaînes à neige !"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Pépite. Elles sont autour de ton rétroviseur."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Ben oui ! Avec les guirlandes, ça fait un collier de fête. Je suis la reine du réveillon !"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Les chaînes, ça va sur les roues. Pour ne pas glisser."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Ah ! Voilà pourquoi je suis sortie du garage en marche arrière et en tournant sur moi-même. Je croyais que c'était du patinage artistique !"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Et le jury t'a mis combien ? Et vous, vos chaînes, vous les montez du premier coup ? Dites-le en commentaire !"
+    }
+  ]
+}
