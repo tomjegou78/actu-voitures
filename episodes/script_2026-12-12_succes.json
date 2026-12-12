@@ -1,0 +1,18 @@
+{
+  "date": "12 décembre",
+  "titre": "Pépite et Gaston",
+  "sujet": "Le bilan de la semaine en 10 minutes",
+  "bandeau": "Mindset",
+  "format": "dialogue",
+  "decor": "neige",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston, j'ai roulé toute la semaine et j'ai l'impression de n'être allée nulle part !"},
+    {"perso": "gaston", "texte": "Normal. Tu roules sans jamais regarder la carte."},
+    {"perso": "pepite", "texte": "La carte ? Mais j'ai pas le temps, moi !"},
+    {"perso": "gaston", "texte": "Dix minutes, une fois par semaine. Un bilan, avec trois questions."},
+    {"perso": "gaston", "texte": "Un : qu'est-ce qui a marché ? Deux : qu'est-ce qui a coincé ? Trois : quelle est ma priorité la semaine prochaine ?"},
+    {"perso": "pepite", "texte": "Alors, ce qui a coincé cette semaine, c'est le frein à main. Je l'ai oublié trois fois."},
+    {"perso": "gaston", "texte": "Voilà. Tu notes, tu corriges, et la semaine d'après, tu avances vraiment."},
+    {"perso": "pepite", "texte": "Et toi, c'est quoi ta priorité pour la semaine prochaine ? Dis-le en commentaire !"}
+  ]
+}
