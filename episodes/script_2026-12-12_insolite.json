@@ -1,0 +1,18 @@
+{
+  "date": "12 décembre",
+  "titre": "Le saviez-vous ?",
+  "sujet": "Une goutte de pluie n'a pas la forme de larme",
+  "bandeau": "Le saviez-vous ?",
+  "format": "dialogue",
+  "decor": "pluie",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston ! Les gouttes de pluie ont une forme de larme, pas vrai ?"},
+    {"perso": "gaston", "texte": "Non. Une vraie goutte de pluie n'a jamais cette forme-là."},
+    {"perso": "pepite", "texte": "Quoi ? Mais tous les dessins montrent une petite larme avec une pointe !"},
+    {"perso": "gaston", "texte": "Les petites gouttes sont toutes rondes. Les grosses s'aplatissent comme un pain à hamburger."},
+    {"perso": "pepite", "texte": "Un pain à hamburger ? Mais qui l'écrase pendant qu'elle tombe ?"},
+    {"perso": "gaston", "texte": "L'air qui pousse dessous. Et si elle devient trop grosse, elle éclate en petites gouttes."},
+    {"perso": "pepite", "texte": "Donc sur mon pare-brise, il pleut des petits pains. J'ai faim maintenant."},
+    {"perso": "gaston", "texte": "Et toi, tu dessinais aussi des larmes ? Dis-le en commentaire !"}
+  ]
+}
