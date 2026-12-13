@@ -1,0 +1,17 @@
+{
+  "date": "13 décembre",
+  "titre": "Pépite & Gaston",
+  "sujet": "On sous-estime le temps de nos tâches",
+  "bandeau": "Mindset",
+  "format": "quiz",
+  "decor": "nuit",
+  "lignes": [
+    {"perso": "pepite", "texte": "Quiz ! Pour finir une tâche, on prévoit : A, trop de temps, B, pas assez, ou C, pile le bon temps ?"},
+    {"perso": "gaston", "texte": "Réponse dans 3, 2, 1 ! B, pas assez. Ça s'appelle l'erreur de planification."},
+    {"perso": "pepite", "texte": "C'est pour ça qu'il est minuit et que je range encore mon coffre !"},
+    {"perso": "gaston", "texte": "Dans une étude, des étudiants prévoyaient 34 jours pour finir leur mémoire. Il leur en a fallu 55."},
+    {"perso": "pepite", "texte": "Et comment je fais pour viser juste ?"},
+    {"perso": "gaston", "texte": "Regarde le temps qu'a vraiment pris ta dernière tâche du même genre. Pars de ce chiffre, et ajoute une marge."},
+    {"perso": "pepite", "texte": "Alors mon coffre, je le finis à Noël ! Tu avais trouvé ? Dis-le en commentaire !"}
+  ]
+}
