@@ -1,0 +1,18 @@
+{
+  "date": "13 décembre",
+  "titre": "Pépite & Gaston",
+  "sujet": "Coincée dans le rond-point",
+  "bandeau": "Le sketch du jour",
+  "format": "dialogue",
+  "decor": "campagne",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston, au secours ! Ça fait vingt tours que je tourne dans ce rond-point !"},
+    {"perso": "gaston", "texte": "Prends la deuxième sortie."},
+    {"perso": "pepite", "texte": "Laquelle ? Elles se ressemblent toutes ! Et le panneau dit juste : toutes directions !"},
+    {"perso": "gaston", "texte": "Justement. Toutes les directions, c'est pratique."},
+    {"perso": "pepite", "texte": "Pas pour moi ! J'ai le tournis, mes enjoliveurs voient double !"},
+    {"perso": "gaston", "texte": "Suis-moi. Je connais ce rond-point par cœur."},
+    {"perso": "pepite", "texte": "Gaston, on repasse devant la même boulangerie pour la cinquième fois !"},
+    {"perso": "gaston", "texte": "Normal, je tourne ici depuis 1998. Et toi, ton record de tours ? Dis-le en commentaire !"}
+  ]
+}
