@@ -1,0 +1,19 @@
+{
+ "date": "13 décembre",
+ "titre": "L'effet von Restorff",
+ "sujet": "Pourquoi on retient la voiture bizarre",
+ "bandeau": "Psycho en 30 s",
+ "numero": 36,
+ "style": "carnet",
+ "format": "narration",
+ "decor": "nuit",
+ "lignes": [
+  {"perso": "pepite", "texte": "Pourquoi je me souviens de la voiture rose du parking, et d'aucune voiture grise ?", "visuel": "pepite", "mot_cle": "rose"},
+  {"perso": "gaston", "texte": "C'est l'effet von Restorff, décrit par une chercheuse allemande en 1933.", "visuel": "chrono", "mot_cle": "Restorff"},
+  {"perso": "gaston", "texte": "Ton cerveau trie sans arrêt. Ce qui se ressemble, il le range dans le même tiroir.", "visuel": "cerveau", "effet": "Clic !", "mot_cle": "tiroir"},
+  {"perso": "gaston", "texte": "Mais ce qui sort du lot déclenche une alerte. C'est nouveau, je garde !", "visuel": "alerte", "effet": "Bam !", "mot_cle": "alerte"},
+  {"perso": "gaston", "texte": "Sur la route, c'est pareil. La voiture insolite reste, les autres s'effacent.", "visuel": "route", "mot_cle": "insolite"},
+  {"perso": "gaston", "texte": "L'astuce : pour retenir un truc important, rends-le différent. Une couleur, un dessin, un objet.", "visuel": "ampoule", "effet": "Zioum !", "mot_cle": "différent"},
+  {"perso": "pepite", "texte": "Je me gare à côté du camion de glaces ! Et toi, quelle voiture t'a marqué ?", "visuel": "duo", "mot_cle": "marqué"}
+ ]
+}
