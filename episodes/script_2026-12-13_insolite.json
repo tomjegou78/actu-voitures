@@ -1,0 +1,38 @@
+{
+  "date": "13 décembre",
+  "titre": "Le saviez-vous ?",
+  "sujet": "Combien de cerveaux a l'étoile de mer ?",
+  "bandeau": "Le saviez-vous ?",
+  "format": "quiz",
+  "decor": "coucher",
+  "lignes": [
+    {
+      "perso": "pepite",
+      "texte": "Gaston ! Une étoile de mer a combien de cerveaux ? A zéro, B un, ou C cinq ?"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Réponse dans 3, 2, 1 ! Zéro. L'étoile de mer n'a pas de cerveau."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Zéro ?! Impossible, elle bouge toute seule !"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Ses nerfs forment un anneau qui relie tous ses bras. Et elle a un petit œil au bout de chaque bras."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Un œil par bras et pas de cerveau ? Moi, j'ai deux phares et je me perds quand même !"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Toi, il te faudrait un GPS sur chaque roue."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Tu avais trouvé ? Dis-le en commentaire !"
+    }
+  ]
+}
