@@ -1,0 +1,30 @@
+{
+  "date": "14 décembre",
+  "titre": "Pépite & Gaston",
+  "sujet": "Se parler comme à une amie",
+  "bandeau": "Mindset",
+  "format": "flash",
+  "decor": "pluie",
+  "lignes": [
+    {
+      "perso": "pepite",
+      "texte": "Gaston ! Ce matin, je me suis traitée de nulle trois fois !"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Stop. Tu dirais ça à une amie qui vient de rater son créneau ?"
+    },
+    {
+      "perso": "pepite",
+      "texte": "Jamais ! Je lui dirais : c'est pas grave, ça arrive à tout le monde, tu vas y arriver."
+    },
+    {
+      "perso": "gaston",
+      "texte": "Alors dis-le-toi aussi. Aujourd'hui, à chaque erreur, parle-toi comme à une amie. Ça marche."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Promis ! Et toi, tu te parles gentiment ? Dis-le en commentaire !"
+    }
+  ]
+}
