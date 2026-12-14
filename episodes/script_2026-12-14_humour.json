@@ -1,0 +1,34 @@
+{
+  "date": "14 décembre",
+  "titre": "Le sketch du jour",
+  "sujet": "Le Bluetooth connecté chez le voisin",
+  "bandeau": "Le sketch du jour",
+  "format": "dialogue",
+  "decor": "coucher",
+  "lignes": [
+    {
+      "perso": "pepite",
+      "texte": "Au secours, Gaston ! Mon autoradio joue de l'accordéon tout seul !"
+    },
+    {
+      "perso": "gaston",
+      "texte": "C'est le Bluetooth. Tu t'es connectée au téléphone du voisin."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Et là j'entends sa tante qui demande si le rôti de dimanche était bien cuit !"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Déconnecte-toi. Tout de suite."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Trop tard ! J'ai répondu que le rôti était parfait. Elle m'invite à déjeuner dimanche prochain !"
+    },
+    {
+      "perso": "pepite",
+      "texte": "Je lui apporte quoi, moi ? Un bidon de liquide de refroidissement ? Aidez-moi en commentaire !"
+    }
+  ]
+}
