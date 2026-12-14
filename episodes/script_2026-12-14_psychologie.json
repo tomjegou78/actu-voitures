@@ -1,0 +1,19 @@
+{
+ "date": "14 décembre",
+ "titre": "Ça n'arrive qu'aux autres",
+ "sujet": "Pourquoi ça n'arrive qu'aux autres",
+ "bandeau": "Psycho en 30 s",
+ "numero": 37,
+ "style": "carnet",
+ "format": "narration",
+ "decor": "nuit",
+ "lignes": [
+  {"perso": "pepite", "texte": "Gaston, je suis crevée, mais ça ira, l'accident, ça n'arrive qu'aux autres !", "visuel": "pepite", "mot_cle": "autres"},
+  {"perso": "gaston", "texte": "Ça, c'est le biais d'optimisme. Il toucherait huit personnes sur dix.", "visuel": "alerte", "effet": "Bam !", "mot_cle": "optimisme"},
+  {"perso": "gaston", "texte": "Ton cerveau surestime les bonnes choses qui vont t'arriver.", "visuel": "cerveau", "mot_cle": "surestime"},
+  {"perso": "gaston", "texte": "Et il sous-estime les mauvaises. Sans même que tu t'en rendes compte.", "visuel": "cerveau", "effet": "Zioum !", "mot_cle": "sous-estime"},
+  {"perso": "gaston", "texte": "Des chercheurs l'ont vu chez des chauffeurs de taxi fatigués, trop sûrs d'eux.", "visuel": "route", "mot_cle": "fatigués"},
+  {"perso": "gaston", "texte": "L'astuce : décide de tes pauses avant de partir, pas une fois sur la route.", "visuel": "ampoule", "effet": "Clic !", "mot_cle": "pauses"},
+  {"perso": "pepite", "texte": "Bon, je m'arrête. Et toi, tu te crois à l'abri ?", "visuel": "duo", "mot_cle": "abri"}
+ ]
+}
