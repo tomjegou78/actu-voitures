@@ -1,0 +1,15 @@
+{
+  "date": "14 décembre",
+  "titre": "Le saviez-vous ?",
+  "sujet": "44 éclairs par seconde sur Terre",
+  "bandeau": "Le saviez-vous ?",
+  "format": "flash",
+  "decor": "nuit",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston ! 44 éclairs par seconde sur la Terre ? N'importe quoi !"},
+    {"perso": "gaston", "texte": "C'est vrai. Les satellites de la NASA les comptent depuis l'espace."},
+    {"perso": "pepite", "texte": "Mais moi, j'en vois presque jamais !"},
+    {"perso": "gaston", "texte": "Ça fait plus de trois millions par jour, surtout dans les pays chauds."},
+    {"perso": "pepite", "texte": "Bon, ce soir je dors au garage. Et toi, l'orage te fait peur ? Dis-le en commentaire !"}
+  ]
+}
