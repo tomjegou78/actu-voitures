@@ -1,0 +1,42 @@
+{
+  "date": "15 décembre",
+  "titre": "Le sketch du jour",
+  "sujet": "Le bruit mystère qui fuit le garagiste",
+  "bandeau": "Le sketch du jour",
+  "format": "dialogue",
+  "decor": "pluie",
+  "lignes": [
+    {
+      "perso": "pepite",
+      "texte": "Gaston, écoute ! J'ai un bruit bizarre : tic-tic-crouic !"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Ça, c'est pour le garagiste. On y va."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Bon, on est au garage. Allez, bruit, montre-toi ! Rien. Pas un tic, pas un crouic !"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Classique. Les bruits ont peur des garagistes."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Quarante euros pour écouter le silence ! Et à peine ressortie : tic-tic-crouic ! Il est revenu !"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Pépite. Ton bruit, c'est un escargot sur ton toit. Il se cache au garage."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Un passager clandestin ! Il voyage gratis depuis une semaine !"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Il lui faut un prénom. Proposez-en un en commentaire !"
+    }
+  ]
+}
