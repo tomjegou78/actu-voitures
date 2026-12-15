@@ -1,0 +1,18 @@
+{
+  "date": "15 décembre",
+  "titre": "Le saviez-vous ?",
+  "sujet": "Le premier permis : démarrer et s'arrêter",
+  "bandeau": "Le saviez-vous ?",
+  "format": "dialogue",
+  "decor": "campagne",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston ! Le tout premier permis, il suffisait de savoir démarrer et freiner ?"},
+    {"perso": "gaston", "texte": "Presque. Paris, 1893 : la préfecture de police crée le premier examen pour conduire."},
+    {"perso": "pepite", "texte": "Et il fallait réviser quoi ? Le code, les panneaux, le créneau ?"},
+    {"perso": "gaston", "texte": "Rien de tout ça. Démarrer, se diriger, s'arrêter. Et quelques notions de dépannage."},
+    {"perso": "pepite", "texte": "Trop facile ! Et ça s'appelait déjà permis de conduire ?"},
+    {"perso": "gaston", "texte": "Non. Un certificat de capacité. Le mot permis de conduire n'arrive qu'en 1922."},
+    {"perso": "pepite", "texte": "Donc moi, avec mes trois créneaux ratés, j'aurais eu mon certificat du premier coup !"},
+    {"perso": "gaston", "texte": "Et toi, tu l'as eu du premier coup, ton permis ? Dis-le en commentaire !"}
+  ]
+}
