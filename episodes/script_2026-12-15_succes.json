@@ -1,0 +1,18 @@
+{
+  "date": "15 décembre",
+  "titre": "Pépite & Gaston",
+  "sujet": "La liste des choses à ne plus faire",
+  "bandeau": "Mindset",
+  "format": "dialogue",
+  "decor": "neige",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston, je veux faire du sport, de l'anglais et de la guitare. Mais je n'ai jamais le temps !"},
+    {"perso": "gaston", "texte": "Alors arrête d'ajouter. Commence par enlever."},
+    {"perso": "pepite", "texte": "Enlever quoi ? Je fais déjà le strict minimum !"},
+    {"perso": "gaston", "texte": "Et hier soir, combien de temps sur ton téléphone ?"},
+    {"perso": "pepite", "texte": "Deux heures de vidéos de pneus qui crissent. C'est culturel !"},
+    {"perso": "gaston", "texte": "Écris ta liste des choses à ne plus faire. Trois lignes, pas plus."},
+    {"perso": "pepite", "texte": "Plus de vidéos après 21 heures. Et le temps gagné, je le donne à l'anglais !"},
+    {"perso": "gaston", "texte": "Voilà. Et toi, qu'est-ce que tu mets sur ta liste à ne plus faire ? Dis-le en commentaire !"}
+  ]
+}
