@@ -1,0 +1,19 @@
+{
+ "date": "15 décembre",
+ "titre": "Le milieu de l'itinéraire",
+ "sujet": "Pourquoi on oublie le milieu de l'itinéraire",
+ "bandeau": "Psycho en 30 s",
+ "numero": 38,
+ "style": "carnet",
+ "format": "narration",
+ "decor": "nuit",
+ "lignes": [
+  {"perso": "pepite", "texte": "On m'explique le chemin, je retiens le début et la fin. Et le milieu, pouf, envolé !", "visuel": "route", "effet": "Pouf !", "mot_cle": "milieu"},
+  {"perso": "gaston", "texte": "C'est l'effet de position. Dans une liste, on retient mieux le début et la fin.", "visuel": "gaston", "mot_cle": "position"},
+  {"perso": "gaston", "texte": "Les premières consignes, tu as le temps de te les répéter. Elles s'installent.", "visuel": "cerveau", "mot_cle": "répéter"},
+  {"perso": "gaston", "texte": "Les dernières sont encore toutes fraîches dans ta mémoire à court terme.", "visuel": "cerveau", "effet": "Clic !", "mot_cle": "fraîches"},
+  {"perso": "gaston", "texte": "Et celles du milieu ? Coincées entre les deux, elles se perdent.", "visuel": "alerte", "mot_cle": "perdent"},
+  {"perso": "gaston", "texte": "L'astuce : redis tout le trajet à voix haute, ou note les étapes du milieu.", "visuel": "ampoule", "effet": "Bam !", "mot_cle": "voix"},
+  {"perso": "pepite", "texte": "Et toi, tu retiens quoi quand on t'explique le chemin ?", "visuel": "duo", "mot_cle": "chemin"}
+ ]
+}
