@@ -1,0 +1,38 @@
+{
+  "date": "16 décembre",
+  "titre": "Mindset avec Pépite et Gaston",
+  "sujet": "Se récompenser après l'effort, pas avant",
+  "bandeau": "Mindset",
+  "format": "quiz",
+  "decor": "coucher",
+  "lignes": [
+    {
+      "perso": "pepite",
+      "texte": "Quiz ! Pour tenir une bonne habitude, je me fais plaisir quand ? A, avant de commencer. B, juste après. C, jamais ?"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Réponse dans 3, 2, 1 ! C'est la B, juste après."
+    },
+    {
+      "perso": "gaston",
+      "texte": "Ton cerveau relie le plaisir à ce que tu viens de faire. Récompense l'effort, et il aura envie de recommencer."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Et si je prends la récompense avant ?"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Alors tu récompenses le canapé. Choisis un petit plaisir, et tu le gardes pour après."
+    },
+    {
+      "perso": "pepite",
+      "texte": "D'accord. Dix minutes de révision, puis un petit lavage avec mousse à la fraise !"
+    },
+    {
+      "perso": "pepite",
+      "texte": "Tu avais trouvé ? Dis-le en commentaire !"
+    }
+  ]
+}
