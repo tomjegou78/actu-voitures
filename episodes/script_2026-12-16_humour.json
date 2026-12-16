@@ -1,0 +1,16 @@
+{
+  "date": "16 décembre",
+  "titre": "Le sketch du jour",
+  "sujet": "Le chauffage qui chauffe à l'arrivée",
+  "bandeau": "Le sketch du jour",
+  "format": "dialogue",
+  "decor": "neige",
+  "lignes": [
+    {"perso": "pepite", "texte": "Gaston, au secours ! Mon conducteur claque des dents depuis vingt minutes !"},
+    {"perso": "gaston", "texte": "Ton chauffage n'est pas encore chaud. C'est normal l'hiver."},
+    {"perso": "pepite", "texte": "Mais je souffle à fond ! Là, c'est de l'air de congélateur, qualité premium !"},
+    {"perso": "gaston", "texte": "Patience. Le moteur doit chauffer d'abord."},
+    {"perso": "pepite", "texte": "Ah ! Ça y est, je sens la chaleur ! C'est les tropiques ici, on va être trop bien !"},
+    {"perso": "gaston", "texte": "Trop tard, vous êtes arrivés. Et chez vous, le chauffage arrive avant ou après le parking ? Dites-le en commentaire !"}
+  ]
+}
