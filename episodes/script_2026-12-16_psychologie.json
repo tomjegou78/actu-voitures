@@ -1,0 +1,19 @@
+{
+ "date": "16 décembre",
+ "titre": "L'effet mouton",
+ "sujet": "Pourquoi on fait comme les autres voitures",
+ "bandeau": "Psycho en 30 s",
+ "numero": 39,
+ "style": "carnet",
+ "format": "narration",
+ "decor": "nuit",
+ "lignes": [
+  {"perso": "pepite", "texte": "Pourquoi je sors de l'autoroute juste parce que tout le monde sort ?", "visuel": "route", "mot_cle": "tout", "effet": "Zioum !"},
+  {"perso": "gaston", "texte": "En 1951, le psychologue Solomon Asch a fait un test tout simple.", "visuel": "chrono", "mot_cle": "Asch"},
+  {"perso": "gaston", "texte": "Comparer des traits. Mais le groupe donnait exprès la mauvaise réponse.", "visuel": "alerte", "mot_cle": "groupe"},
+  {"perso": "gaston", "texte": "Trois personnes sur quatre ont suivi le groupe au moins une fois.", "visuel": "duo", "mot_cle": "suivi", "effet": "Bam !"},
+  {"perso": "gaston", "texte": "Ton cerveau déteste être à part. Suivre les autres le rassure.", "visuel": "cerveau", "mot_cle": "rassure"},
+  {"perso": "gaston", "texte": "L'astuce : avant de suivre, demande-toi ce que toi tu vois.", "visuel": "ampoule", "mot_cle": "vois", "effet": "Clic !"},
+  {"perso": "pepite", "texte": "Et toi, tu suis souvent la file sans savoir pourquoi ?", "visuel": "pepite", "mot_cle": "file"}
+ ]
+}
