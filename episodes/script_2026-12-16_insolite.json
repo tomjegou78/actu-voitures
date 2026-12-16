@@ -1,0 +1,38 @@
+{
+  "date": "16 décembre",
+  "titre": "Le saviez-vous ?",
+  "sujet": "Le sommet le plus proche des étoiles",
+  "bandeau": "Le saviez-vous ?",
+  "format": "quiz",
+  "decor": "campagne",
+  "lignes": [
+    {
+      "perso": "pepite",
+      "texte": "Gaston ! Quel sommet est le plus loin du centre de la Terre ? A, l'Everest. B, le Chimborazo. C, le Kilimandjaro ?"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Réponse dans 3, 2, 1 ! B, le Chimborazo, un volcan en Équateur."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Impossible ! L'Everest est le plus haut du monde, tout le monde le sait !"
+    },
+    {
+      "perso": "gaston",
+      "texte": "Le plus haut au-dessus de la mer, oui. Mais la Terre n'est pas une boule parfaite : elle est plus large à l'équateur."
+    },
+    {
+      "perso": "gaston",
+      "texte": "Le Chimborazo est posé sur ce bourrelet. Son sommet est à plus de 2 kilomètres plus loin du centre que celui de l'Everest."
+    },
+    {
+      "perso": "pepite",
+      "texte": "Donc la Terre a des poignées d'amour, comme toi après les fêtes !"
+    },
+    {
+      "perso": "pepite",
+      "texte": "Tu avais trouvé ? Dis-le en commentaire !"
+    }
+  ]
+}
