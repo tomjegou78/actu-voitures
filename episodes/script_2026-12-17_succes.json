@@ -1,0 +1,15 @@
+{
+  "date": "17 décembre",
+  "titre": "Vider sa tête sur papier",
+  "sujet": "Écrire ses peurs avant une épreuve",
+  "bandeau": "Mindset",
+  "format": "flash",
+  "decor": "nuit",
+  "lignes": [
+    {"perso": "pepite", "texte": "Dix minutes d'écriture, et de meilleures notes à l'examen ?!"},
+    {"perso": "gaston", "texte": "Oui. Dans une étude, des élèves stressés qui écrivaient leurs peurs avant l'épreuve ont mieux réussi."},
+    {"perso": "pepite", "texte": "Demain, j'ai mon contrôle technique. J'en ai les essuie-glaces qui tremblent !"},
+    {"perso": "gaston", "texte": "Alors ce soir, prends une feuille et vide ta tête. Tes peurs sur le papier, pas dans le moteur."},
+    {"perso": "pepite", "texte": "Et toi, ton stress, tu l'écris ou tu le gardes ? Dis-le en commentaire !"}
+  ]
+}
